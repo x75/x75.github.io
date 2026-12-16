@@ -11,7 +11,7 @@ tags: ai economy society madness
 
 Hello, long time no posting but I have not given up. Working on this
 "not standing in my own way thing" too. Here we go, a kind of reactive
-and very off the top of my head idea.
+and very off the top off my head idea.
 
 ## Enter topic: AI x mathematics and where we are going
 
